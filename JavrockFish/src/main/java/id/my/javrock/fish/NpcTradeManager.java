@@ -35,7 +35,7 @@ public class NpcTradeManager implements Listener {
         villager.customName(TextUtil.parse(configManager.getNpcName()));
         villager.setCustomNameVisible(true);
         villager.setProfession(Villager.Profession.FISHERMAN);
-        villager.setVillagerType(Villager.VillagerType.PLAINS);
+        villager.setVillagerType(Villager.Type.PLAINS);
         villager.setVillagerLevel(5);
         villager.setAI(false);
         villager.setSilent(true);
